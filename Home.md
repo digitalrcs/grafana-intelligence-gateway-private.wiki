@@ -1,7 +1,26 @@
 # Grafana Intelligence Gateway — Private
 
-This wiki documents the internal edition with dashboard and selected-panel DOM capture, PNG/JPEG uploads, and secure AI analysis. The source repository is public; intended Grafana distribution and signing are private. This edition is not distributed through the public Grafana plugin catalog.
+This wiki documents the private internal edition for internal deployments. The internal-edition repository is [https://github.com/digitalrcs/grafana-intelligence-gateway-private](https://github.com/digitalrcs/grafana-intelligence-gateway-private). Current development build: **1.2.0-private.1**, unsigned; private signing and deployment approval remain pending.
 
-Current development version: **1.2.0-private.1**. Private signing and deployment approval remain pending.
+The full feature set is retained: query-data analysis, dashboard and selected-panel capture, PNG/JPEG uploads, previews and explicit image submission. Use the Dashboard data source to reuse another panel's results. Captures do not deliberately refresh queries, but lazy panels and scheduled refreshes can still load data. Never infer a universal no-query guarantee from the successful local test.
 
-[Versioned documentation](https://github.com/digitalrcs/grafana-intelligence-gateway-private/blob/main/docs/wiki/Home.md)
+- [Installation](Installation)
+- [Panel setup](Panel-Setup-and-Configuration)
+- [Share panel data](Connecting-Data-from-Other-Panels)
+- [Image analysis](Image-Analysis)
+- [AI provider settings](Configuration-AI-Providers)
+- [LM Studio](LM-Studio-Setup)
+- [OpenAI](OpenAI-Setup)
+- [Copilot Studio preview](Copilot-Studio-Notes)
+- [Prompts and context](Prompt-Engineering-Guide)
+- [Private Docker demo](Docker-Private)
+- [Private signing and deployment](Private-Signing-and-Deployment)
+- [Validation](Validation)
+- [Security](Security-Considerations)
+- [Development](Development-and-Contributing)
+
+This wiki is versioned under docs/wiki in the public source repository for the internal edition. The public edition has separate source and documentation; do not publish private capture changes there.
+
+## Distribution boundary
+
+This source repository and wiki are publicly readable. Grafana private signing governs installation for the intended internal instances; this edition is not submitted to the public plugin catalog because it retains cross-panel DOM capture. The separate catalog edition omits that functionality.
