@@ -26,3 +26,9 @@ This wiki is versioned under docs/wiki in the public source repository for the i
 ## Distribution boundary
 
 This source repository and wiki are publicly readable. Grafana private signing governs installation for the intended internal instances; this edition is not submitted to the public plugin catalog because it retains cross-panel DOM capture. The separate catalog edition omits that functionality.
+
+## Versioned documentation
+
+The [multi-page user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+
+This is the private edition. Its documentation is prepared for private distribution, not publication to the public Grafana catalog.
