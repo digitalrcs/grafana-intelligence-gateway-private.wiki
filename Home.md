@@ -29,6 +29,6 @@ This source repository and wiki are publicly readable. Grafana private signing g
 
 ## Versioned documentation
 
-The [multi-page user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+The [multi-page user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/main/catalog-docs) covers setup, supported workflows, options, and troubleshooting. The pages are maintained alongside the plugin source and ship with releases that include the documentation integration.
 
 This is the private edition. Its documentation is prepared for private distribution, not publication to the public Grafana catalog.

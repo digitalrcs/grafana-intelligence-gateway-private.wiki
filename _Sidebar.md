@@ -9,4 +9,4 @@
 - [Validation](Validation)
 - [Security](Security-Considerations)
 - [Development](Development-and-Contributing)
-- [Versioned user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs)
+- [Versioned user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/main/catalog-docs)
